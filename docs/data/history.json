@@ -5,16 +5,6 @@
     "rdv": 31,
     "close": 0,
     "deal": 0,
-    "cpl": 48.93,
-    "leads": 14,
-    "spend": 684.96
-  },
-  {
-    "date": "2026-10-08",
-    "contact": 8,
-    "rdv": 31,
-    "close": 0,
-    "deal": 0,
     "cpl": 50.49,
     "leads": 14,
     "spend": 706.81
@@ -1622,6 +1612,15 @@
   },
   {
     "date": "2026-11-27",
+    "contact": 0,
+    "rdv": 0,
+    "close": 0,
+    "deal": 0,
+    "leads": 0,
+    "spend": 0
+  },
+  {
+    "date": "2026-11-28",
     "contact": 0,
     "rdv": 0,
     "close": 0,
