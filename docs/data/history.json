@@ -1,15 +1,5 @@
 [
   {
-    "date": "2026-10-11",
-    "contact": 14,
-    "rdv": 14,
-    "close": 0,
-    "deal": 0,
-    "cpl": 47.51,
-    "leads": 10,
-    "spend": 475.06
-  },
-  {
     "date": "2026-10-12",
     "contact": 14,
     "rdv": 29,
@@ -1614,6 +1604,15 @@
   },
   {
     "date": "2026-12-05",
+    "contact": 0,
+    "rdv": 0,
+    "close": 0,
+    "deal": 0,
+    "leads": 0,
+    "spend": 0
+  },
+  {
+    "date": "2026-12-06",
     "contact": 0,
     "rdv": 0,
     "close": 0,
