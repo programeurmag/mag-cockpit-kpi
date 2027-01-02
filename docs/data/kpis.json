@@ -1,6 +1,6 @@
 {
   "source": "live",
-  "generated_at": "2027-01-02T01:27:45.001419+00:00",
+  "generated_at": "2027-01-02T08:19:59.423056+00:00",
   "labor_trend": [],
   "season": [],
   "rent": [
@@ -51,7 +51,7 @@
   ],
   "periods": {
     "current": {
-      "label": "25 Dec – 01 Jan 2027",
+      "label": "26 Dec – 02 Jan 2027",
       "ventes": [
         {
           "k": "contact",
@@ -72,7 +72,7 @@
           "target": 60,
           "dir": "up",
           "targetLabel": "≥ 60 %",
-          "streak": 150
+          "streak": 151
         },
         {
           "k": "close",
@@ -224,12 +224,12 @@
   },
   "fbads": {
     "window_current": {
-      "since": "2026-12-25",
-      "until": "2027-01-01"
+      "since": "2026-12-26",
+      "until": "2027-01-02"
     },
     "window_previous": {
-      "since": "2026-12-18",
-      "until": "2026-12-25"
+      "since": "2026-12-19",
+      "until": "2026-12-26"
     },
     "adsets": [],
     "ads": [],
@@ -237,7 +237,7 @@
     "creative_revenue": {
       "window": {
         "since": "2027-01-01",
-        "until": "2027-01-01"
+        "until": "2027-01-02"
       },
       "creatives_ytd": [],
       "creatives_by_month": [],

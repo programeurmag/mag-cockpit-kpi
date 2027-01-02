@@ -1,14 +1,5 @@
 [
   {
-    "date": "2026-11-05",
-    "contact": 0,
-    "rdv": 0,
-    "close": 0,
-    "deal": 0,
-    "leads": 0,
-    "spend": 0
-  },
-  {
     "date": "2026-11-06",
     "contact": 0,
     "rdv": 0,
@@ -1612,6 +1603,15 @@
   },
   {
     "date": "2027-01-01",
+    "contact": 0,
+    "rdv": 0,
+    "close": 0,
+    "deal": 0,
+    "leads": 0,
+    "spend": 0
+  },
+  {
+    "date": "2027-01-02",
     "contact": 0,
     "rdv": 0,
     "close": 0,
