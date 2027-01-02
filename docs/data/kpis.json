@@ -1,6 +1,6 @@
 {
   "source": "live",
-  "generated_at": "2027-01-01T20:16:49.317646+00:00",
+  "generated_at": "2027-01-02T01:27:45.001419+00:00",
   "labor_trend": [],
   "season": [],
   "rent": [
@@ -72,7 +72,7 @@
           "target": 60,
           "dir": "up",
           "targetLabel": "≥ 60 %",
-          "streak": 149
+          "streak": 150
         },
         {
           "k": "close",
